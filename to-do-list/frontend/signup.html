@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sign up — ToDo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <h1>Create account</h1>
+    <form id="signupForm">
+      <label>Email<input type="email" id="email" required></label>
+      <label>Password<input type="password" id="password" minlength="6" required></label>
+      <label>Confirm Password<input type="password" id="confirm" minlength="6" required></label>
+      <button type="submit" class="primary">Create account</button>
+    </form>
+    <p class="muted">Already have an account? <a href="login.html">Sign in</a></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dashboard — ToDo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Tasks</h1>
+    <button id="logoutBtn" class="link">Logout</button>
+  </header>
+  <main class="panel">
+    <form id="addForm" class="row">
+      <input id="taskInput" placeholder="Add new task" required>
+      <button type="submit" class="primary">Add</button>
+    </form>
+    <ul id="tasks" class="tasks"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
